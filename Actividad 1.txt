@@ -1,0 +1,37 @@
+Pregunta 1
+¿Cuál de las siguientes opciones describe mejor qué es la ciudadanía digital?
+
+B. El uso responsable de la tecnología para informarse, participar y compartir información de manera ética
+
+Pregunta 2
+¿Cuál es la razón principal por la que es importante verificar la información antes de compartirla en internet?
+
+C. Para evitar difundir información falsa o engañosa
+
+Pregunta 3
+¿Cuál de las siguientes opciones define mejor un algoritmo?
+
+B. Una lista de pasos ordenados para resolver un problema
+
+Pregunta 4
+En un texto de 8 a 10 líneas, responde:
+¿Qué relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas como Git?
+
+La relación que puedo encontrar en estos elementos es que todas deben tener participación responsable en la que se incluya la cooperación
+la toma de decisiones basadas en criterios objetivos, también generar confianza entre los individuos para generar seguridad en las acciones
+y la igualdad de condiciones y oportunidades respetar y garantizar los derechos.
+
+Pregunta 5 — Actividad práctica de algoritmia
+Escribe un algoritmo de mínimo 6 pasos para explicar:
+
+¿Cómo compartir información confiable en internet?
+
+1. Leer la información.
+2. Consultar las fuentes.
+3. Comparar información.
+4. Dimensionar el alcance de la información.
+5. Conocer a qué segmento de la población interesaría la información.
+6. Compartir la información.
+
+
+Git_2026
