@@ -1,0 +1,11 @@
+Pregunta 5 — Actividad práctica de algoritmia
+Escribe un algoritmo de mínimo 6 pasos para explicar:
+
+¿Cómo compartir información confiable en internet?
+
+1. Leer la información.
+2. Consultar las fuentes.
+3. Comparar información.
+4. Dimensionar el alcance de la información.
+5. Conocer a qué segmento de la población interesaría la información.
+6. Compartir la información.
